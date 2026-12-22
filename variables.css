@@ -1,0 +1,74 @@
+/* ==========================================================================
+   TukarBisa Design System — Soft Neo-Brutalism Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Palette */
+  --bg-page: #FAF8F3;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F6F3EC;
+  --bg-dark: #111111;
+  --bg-dark-soft: #1D1D1D;
+
+  /* Signature Accents (Exact Match to UI Reference) */
+  --lime: #D9F85A;
+  --lime-hover: #CCF042;
+  --lime-soft: #EEFBB8;
+
+  --lavender: #DDD4FF;
+  --lavender-hover: #D0C4FF;
+  --lavender-soft: #F1EDFF;
+
+  --coral: #FF7851;
+  --coral-hover: #FF663B;
+  --coral-soft: #FFE4DC;
+
+  /* Text & Neutral */
+  --ink: #111111;
+  --ink-secondary: #5C5B57;
+  --ink-muted: #7C7A73;
+  --ink-inverse: #FFFFFF;
+
+  /* Borders */
+  --border-ink: 2px solid #111111;
+  --border-ink-thin: 1.5px solid #111111;
+  --border-soft: 1.5px solid #E7E3D8;
+  --border-divider: 1px solid #ECE8DF;
+
+  /* Hard Offset Shadows (Soft Neo-Brutalism Signature) */
+  --shadow-sm: 2px 3px 0 #111111;
+  --shadow-md: 4px 5px 0 #111111;
+  --shadow-lg: 6px 7px 0 #111111;
+  --shadow-hover: 5px 6px 0 #111111;
+  --shadow-none: 0 0 0 #111111;
+
+  /* Radii */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 18px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout Metrics */
+  --sidebar-w: 256px;
+  --topbar-h: 72px;
+  --bottomnav-h: 74px;
+  --max-content: 1120px;
+
+  /* Transitions */
+  --t-fast: 140ms cubic-bezier(0.22, 1, 0.36, 1);
+  --t-med: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-sidebar: 30;
+  --z-popover: 45;
+  --z-drawer: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+}

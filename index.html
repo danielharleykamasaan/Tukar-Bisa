@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TukarBisa — Platform Barter Skill Mahasiswa</title>
+  <meta name="description" content="TukarBisa: aplikasi web barter skill mahasiswa bergaya Soft Neo-Brutalism dengan Time Pass, jadwal sesi, chat interaktif, portofolio, serta sistem ganti profil." />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets (Modular) -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar (Desktop & Tablet) -->
+    <aside class="sidebar" aria-label="Navigasi utama">
+      <div class="brand">
+        <div class="brand-mark" data-icon="swapShort" data-size="22"></div>
+        <div class="brand-text">
+          <span class="brand-name">TukarBisa</span>
+          <span class="brand-tag">Barter Skill Kampus</span>
+        </div>
+      </div>
+
+      <nav class="nav-list">
+        <button class="nav-item active" data-nav="explore">
+          <span class="nav-icon" data-icon="compass" data-size="20"></span>
+          <span>Eksplor</span>
+        </button>
+        <button class="nav-item" data-nav="sessions">
+          <span class="nav-icon" data-icon="calendar" data-size="20"></span>
+          <span>Sesi Saya</span>
+          <span class="nav-badge js-session-badge">2</span>
+        </button>
+        <button class="nav-item" data-nav="wallet">
+          <span class="nav-icon" data-icon="wallet" data-size="20"></span>
+          <span>Dompet Waktu</span>
+        </button>
+        <button class="nav-item" data-nav="profile">
+          <span class="nav-icon" data-icon="user" data-size="20"></span>
+          <span>Profil Kamu</span>
+        </button>
+      </nav>
+
+      <!-- Mini Time Pass Card in Sidebar -->
+      <div class="sidebar-wallet-mini" id="sidebar-wallet-mini" role="button" tabindex="0">
+        <div class="swm-label">Time Pass Aktif</div>
+        <div class="swm-value" id="swm-balance">3.0 Jam</div>
+        <div class="swm-sub">1 Jam Ngajar = 1 Kredit</div>
+        <div class="swm-dots" id="swm-dots"></div>
+      </div>
+
+      <!-- Sidebar User Card + Quick Profile Switcher -->
+      <div class="sidebar-user" id="sidebar-user-card" role="button" tabindex="0" title="Buka Profil Kamu">
+        <img src="assets/avatars/zaki.svg" alt="Zaki Irsyada" id="sidebar-user-avatar" />
+        <div class="sidebar-user-meta">
+          <div class="sidebar-user-name" id="sidebar-user-name">Zaki Irsyada</div>
+          <div class="sidebar-user-sub" id="sidebar-user-sub">S1 Sistem Informasi • ★ 4.9</div>
+        </div>
+        <button type="button" class="sidebar-switch-btn" id="sidebar-switch-btn" title="Ganti profil akun" aria-label="Ganti profil akun">
+          <span data-icon="swapShort" data-size="14"></span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <div class="main-area">
+      <!-- Sticky Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="topbar-mobile-brand">
+            <span class="brand-mark" style="width:30px;height:30px;border-radius:9px;" data-icon="swapShort" data-size="16"></span>
+            <span>TukarBisa</span>
+          </div>
+          <div class="topbar-breadcrumb" id="topbar-breadcrumb">
+            <span>TukarBisa</span> / <strong>Eksplor</strong>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="account-switcher-pill" id="topbar-switch-profile-btn" title="Ganti profil akun" aria-label="Ganti profil akun">
+            <img src="assets/avatars/zaki.svg" alt="Zaki Irsyada" id="topbar-avatar-img" />
+            <span class="asp-name" id="topbar-avatar-name">Zaki</span>
+            <span class="asp-caret" data-icon="chevronDown" data-size="13"></span>
+          </button>
+
+          <button class="btn btn-outline btn-sm desktop-only" id="preview-mode-btn" title="Ganti tampilan Web Desktop / Preview HP">
+            Preview HP
+          </button>
+
+          <div class="notif-wrap">
+            <button class="btn-icon" id="notif-btn" aria-label="Notifikasi" title="Notifikasi">
+              <span data-icon="bell" data-size="18"></span>
+              <span class="icon-dot" id="notif-unread-dot"></span>
+            </button>
+            <div id="notif-popover-slot"></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic Page Content -->
+      <main class="view-wrapper" id="view-root"></main>
+    </div>
+  </div>
+
+  <!-- Bottom Navigation (Mobile & Mode Preview HP) -->
+  <nav class="bottom-nav" aria-label="Navigasi bawah">
+    <button class="bnav-item active" data-nav="explore">
+      <span data-icon="compass" data-size="20"></span>
+      <span>Eksplor</span>
+    </button>
+    <button class="bnav-item" data-nav="sessions">
+      <span data-icon="calendar" data-size="20"></span>
+      <span>Sesi</span>
+      <span class="bnav-badge js-session-badge">2</span>
+    </button>
+    <button class="bnav-item" data-nav="wallet">
+      <span data-icon="wallet" data-size="20"></span>
+      <span>Dompet</span>
+    </button>
+    <button class="bnav-item" data-nav="profile">
+      <span data-icon="user" data-size="20"></span>
+      <span>Profil</span>
+    </button>
+  </nav>
+
+  <!-- Modal / Slide-over Drawer Layer -->
+  <div id="overlay-root"></div>
+
+  <!-- Toast Notifications -->
+  <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
+
+  <!-- Modular JavaScript (Order matters) -->
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

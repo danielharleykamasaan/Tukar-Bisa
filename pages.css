@@ -1,0 +1,912 @@
+/* ==========================================================================
+   Page-Specific Responsive Layouts (Matches All 5 Screenshots 1:1)
+   ========================================================================== */
+
+/* Shared Page Header */
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.page-title {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+.page-subtitle {
+  font-size: 15px;
+  color: var(--ink-secondary);
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 14px;
+}
+.section-title {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+/* ------------------ 1. EKSPLOR PAGE ------------------ */
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.match-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.match-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.match-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.match-card-info {
+  min-width: 0;
+  flex: 1;
+}
+.match-name {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.match-major {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  font-weight: 500;
+  margin-top: 1px;
+}
+
+.swap-bar {
+  background: var(--bg-surface);
+  border: var(--border-ink-thin);
+  border-radius: var(--r-pill);
+  padding: 11px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.swap-bar .swap-icon {
+  color: var(--ink);
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+.swap-bar span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.match-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.match-meta {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.partner-card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  cursor: pointer;
+}
+.partner-card-top {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.partner-card-info {
+  min-width: 0;
+  flex: 1;
+}
+.partner-name {
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+.partner-rating {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.partner-swap-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.partner-swap-line .teach {
+  font-weight: 800;
+  color: var(--ink);
+}
+.partner-swap-line .seek {
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.active-filter-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+/* ------------------ 2. DETAIL PARTNER & BOOKING ------------------ */
+.detail-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.detail-profile-hero {
+  background: var(--bg-surface);
+  border: var(--border-soft);
+  border-radius: var(--r-xl);
+  padding: 28px 24px 24px;
+  text-align: center;
+}
+.detail-name {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-top: 14px;
+}
+.detail-meta {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  font-weight: 600;
+  margin-top: 4px;
+}
+.detail-bio {
+  font-size: 14.5px;
+  color: var(--ink);
+  font-weight: 500;
+  max-width: 440px;
+  margin: 14px auto 20px;
+  line-height: 1.5;
+}
+
+.detail-swap-box {
+  background: var(--lime);
+  border: var(--border-ink);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+  padding: 18px 16px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  position: relative;
+}
+.dsb-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dsb-label {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--ink);
+}
+.dsb-tags {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.dsb-divider {
+  position: relative;
+  height: 100%;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dsb-divider::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1.5px;
+  background: var(--ink);
+}
+.dsb-circle {
+  position: relative;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--ink-inverse);
+  display: grid;
+  place-items: center;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.portfolio-card {
+  border: var(--border-ink-thin);
+  border-radius: var(--r-md);
+  background: var(--bg-surface);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform var(--t-fast), box-shadow var(--t-fast);
+  text-align: left;
+}
+.portfolio-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+.portfolio-foot {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.booking-panel {
+  position: sticky;
+  top: 94px;
+  background: var(--bg-surface);
+  border: var(--border-ink);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-md);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.booking-sublabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  margin-bottom: 8px;
+}
+.date-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.slot-pill {
+  padding: 11px 6px;
+  border-radius: var(--r-pill);
+  font-size: 13.5px;
+  font-weight: 800;
+  background: var(--bg-surface);
+  border: var(--border-soft);
+  text-align: center;
+  transition: all var(--t-fast);
+}
+.slot-pill:hover {
+  border-color: var(--ink);
+}
+.slot-pill.selected-dark {
+  background: var(--ink);
+  color: var(--lime);
+  border-color: var(--ink);
+}
+.slot-pill.selected-lavender {
+  background: var(--lavender);
+  color: var(--ink);
+  border: var(--border-ink-thin);
+}
+.booking-summary-box {
+  background: var(--bg-subtle);
+  border: var(--border-soft);
+  border-radius: var(--r-sm);
+  padding: 12px 14px;
+  font-size: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* ------------------ 3. SESI SAYA PAGE ------------------ */
+.sessions-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(260px, 0.7fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.session-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.session-badges {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.session-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.session-title {
+  font-size: 17.5px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.session-partner {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  font-weight: 500;
+  margin-top: 2px;
+}
+.session-info-pill {
+  background: var(--bg-subtle);
+  border: 1px solid #EAE6DD;
+  border-radius: var(--r-sm);
+  padding: 11px 14px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.session-actions {
+  display: flex;
+  gap: 10px;
+}
+.session-actions .btn-primary-flex {
+  flex: 1;
+}
+
+.session-side-card {
+  background: var(--bg-surface);
+  border: var(--border-ink-thin);
+  border-radius: var(--r-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.mini-stat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: var(--border-divider);
+  font-size: 13.5px;
+}
+.mini-stat-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* ------------------ 4. DOMPET WAKTU PAGE ------------------ */
+.wallet-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 24px;
+  align-items: start;
+}
+
+/* Ticket Card with Circular Cutout Notches */
+.time-pass-card {
+  background: var(--ink);
+  color: var(--ink-inverse);
+  border-radius: var(--r-lg);
+  padding: 22px;
+  border: var(--border-ink);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+}
+.tp-eyebrow {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--lime);
+  text-transform: uppercase;
+}
+.tp-balance {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-top: 6px;
+  line-height: 1.1;
+}
+.tp-sub {
+  font-size: 13.5px;
+  color: #D2D1CC;
+  margin-top: 5px;
+  font-weight: 500;
+}
+.tp-slots-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+.tp-slots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tp-slot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.tp-slot.active {
+  background: var(--lime);
+  color: var(--ink);
+}
+.tp-slot.empty {
+  border: 1.5px dashed #8A8A8A;
+}
+.tp-slot-label {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--lime);
+}
+
+.tp-perforation {
+  position: relative;
+  margin: 22px -22px;
+  border-top: 1.5px dashed #6B6B6B;
+  height: 1px;
+}
+.tp-perforation::before,
+.tp-perforation::after {
+  content: '';
+  position: absolute;
+  top: -13px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--bg-page);
+}
+.tp-perforation::before { left: -12px; }
+.tp-perforation::after { right: -12px; }
+body.mobile-preview .tp-perforation::before,
+body.mobile-preview .tp-perforation::after {
+  background: var(--bg-surface);
+}
+
+.tp-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 18px;
+}
+.stat-card {
+  border-radius: var(--r-lg);
+  padding: 20px;
+  border: var(--border-ink-thin);
+  background: var(--bg-surface);
+}
+.stat-card.lavender {
+  background: var(--lavender);
+}
+.stat-num {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.stat-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-secondary);
+  margin-top: 3px;
+}
+
+.activity-chart-card {
+  margin-top: 18px;
+  background: var(--bg-surface);
+  border: var(--border-ink-thin);
+  border-radius: var(--r-lg);
+  padding: 18px 20px;
+}
+.chart-legend {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  border: 1px solid var(--ink);
+}
+.bar-chart {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  align-items: end;
+  height: 120px;
+  margin-top: 16px;
+}
+.bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  justify-content: flex-end;
+}
+.bar-pair {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 88px;
+}
+.bar-col {
+  width: 18px;
+  border-radius: 6px 6px 2px 2px;
+  border: 1.5px solid var(--ink);
+  transition: height 300ms ease;
+}
+.bar-col.in { background: var(--lime); }
+.bar-col.out { background: var(--coral); }
+.bar-lbl {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.history-panel {
+  background: var(--bg-surface);
+  border: var(--border-ink-thin);
+  border-radius: var(--r-lg);
+  padding: 20px;
+}
+.tx-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: var(--border-divider);
+}
+.tx-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.tx-title {
+  font-size: 15px;
+  font-weight: 800;
+}
+.tx-sub {
+  font-size: 13px;
+  color: var(--ink-secondary);
+  margin-top: 2px;
+}
+
+/* ------------------ 5. PROFIL KAMU PAGE ------------------ */
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(290px, 0.9fr) minmax(0, 1.1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.profile-identity-card {
+  background: var(--bg-surface);
+  border: var(--border-soft);
+  border-radius: var(--r-xl);
+  padding: 28px 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.profile-name {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-top: 14px;
+}
+.profile-school {
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  font-weight: 500;
+  margin-top: 4px;
+}
+.profile-rating-pill {
+  margin-top: 12px;
+}
+
+.open-slot-card {
+  margin-top: 18px;
+  background: var(--lime);
+  border: var(--border-ink);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-md);
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+  transition: background var(--t-fast);
+}
+.open-slot-card.off {
+  background: var(--bg-subtle);
+}
+.open-slot-title {
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.open-slot-sub {
+  font-size: 12.5px;
+  color: var(--ink);
+  opacity: 0.85;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+.profile-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.skill-card {
+  background: var(--bg-surface);
+  border: var(--border-ink-thin);
+  border-radius: var(--r-lg);
+  padding: 20px;
+}
+.skill-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+.skill-card-title {
+  font-size: 16.5px;
+  font-weight: 800;
+}
+.add-link {
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.skill-tags-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge-scroll {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+.badge-scroll::-webkit-scrollbar {
+  display: none;
+}
+.barter-badge {
+  padding: 10px 16px;
+  border-radius: var(--r-pill);
+  border: var(--border-ink-thin);
+  font-size: 13.5px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.menu-list-card {
+  background: var(--bg-surface);
+  border: var(--border-soft);
+  border-radius: var(--r-lg);
+  padding: 4px 18px;
+}
+.menu-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: var(--border-divider);
+  font-size: 15px;
+  font-weight: 800;
+  transition: transform var(--t-fast);
+  text-align: left;
+}
+.menu-row:last-child {
+  border-bottom: none;
+}
+.menu-row:hover {
+  transform: translateX(3px);
+}
+
+/* Mobile Preview & Small Screens Collapse Multi-Column Grids */
+@media (max-width: 960px) {
+  .detail-layout,
+  .sessions-layout,
+  .wallet-layout,
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+  .booking-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .match-grid,
+  .partner-grid,
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+  .page-title {
+    font-size: 26px;
+  }
+}
+
+/* Force single-column authentic mobile view inside Preview HP frame */
+body.mobile-preview .match-grid,
+body.mobile-preview .partner-grid,
+body.mobile-preview .detail-layout,
+body.mobile-preview .sessions-layout,
+body.mobile-preview .wallet-layout,
+body.mobile-preview .profile-layout {
+  grid-template-columns: 1fr;
+}
+body.mobile-preview .portfolio-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+body.mobile-preview .booking-panel {
+  position: static;
+}
+body.mobile-preview .page-title {
+  font-size: 26px;
+}
+body.mobile-preview .detail-profile-hero {
+  border: none;
+  padding: 8px 0 12px;
+}
+body.mobile-preview .profile-identity-card {
+  border: none;
+  padding: 8px 0 6px;
+}
+
+/* Profile Kamu — subtle additions for Edit / Switch / Bio */
+.profile-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.profile-email-chip {
+  margin-top: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+  word-break: break-word;
+}
+.profile-bio-text {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: var(--ink);
+  font-weight: 500;
+  line-height: 1.48;
+  max-width: 340px;
+}
+.profile-id-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  width: 100%;
+}
+.profile-updated-note {
+  margin-top: 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+body.mobile-preview .profile-header-actions .btn-text-hide-mp {
+  display: none;
+}
